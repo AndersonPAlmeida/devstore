@@ -22,17 +22,17 @@ export function Header() {
 
       <div className="flex items-center gap-4">
         <div className="flex items-center gap-2">
-          <ShoppingBag className="w-4 h-4" />
+          <ShoppingBag className="h-4 w-4" />
           <span className="text-sm">Cart (0)</span>
         </div>
 
-        <div className="w-px h-4 bg-zinc-700" />
+        <div className="w-px h-4 bg-zinc-700"></div>
 
         <Link href="/" className="flex items-center gap-2 hover:underline">
-          <span>Account</span>
+          <span className="text-sm">Account</span>
           <Image
             src="https://github.com/andersonPAlmeida.png"
-            className="w-6 h-6 rounded-full"
+            className="h-6 w-6 rounded-full"
             width={24}
             height={24}
             alt=""
